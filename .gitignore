@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.DS_Store
+
+# Reproducible generated exports
+/dist/catalog.js
+/dist/catalog.json
+/dist/conditions.js
+/dist/conditions.json
+/dist/digitized-traces.js
+/dist/digitized-traces.json
+/dist/measurement-sources.js
+/dist/measurement-sources.json
+/dist/profiles.csv
+/dist/usage.csv
+/dist/downloads/
+/dist/trace-downloads/
